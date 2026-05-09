@@ -554,7 +554,7 @@ export default function BatchPage() {
       <div className="bg-white border-b border-slate-200 px-8 py-5">
         <p className="text-xs font-semibold uppercase tracking-widest text-slate-400">Verification</p>
         <h1 className="mt-0.5 text-xl font-bold text-slate-900">Batch Checker</h1>
-        <p className="mt-1 text-xs text-slate-400">Match claims against unchecked transactions and group them into a batch.</p>
+        <p className="mt-1 text-xs text-slate-400">Verify claims match transactions and create batches.</p>
       </div>
 
       <div className="px-8 py-6">
